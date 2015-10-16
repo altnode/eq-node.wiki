@@ -1,1 +1,1 @@
-Welcome to the eq-node wiki!
+![](https://github.com/altnode/eq-node/wiki/images/eq-node.png)
